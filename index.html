@@ -3,144 +3,513 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Hyo &amp; Noo · coming soon</title>
-  <meta name="description" content="Hyo &amp; Noo의 결혼식, 2027년 1월 16일 토요일. 모바일 청첩장을 준비하고 있어요.">
-  <!-- 공유 미리보기 문구는 정식 청첩장이 열린 뒤에도 그대로 맞는 말로만 둬요(카톡이 한동안 캐시하기 때문).
-       미리보기 이미지는 일부러 연결하지 않았어요. 정식 오픈 때 og:image를 절대 주소로 추가하세요. -->
+  <title>Hyo &amp; Noo · 2027.01.16</title>
+  <meta name="description" content="김민우 · 김효경, 2027년 1월 16일 토요일 오전 11시, 아펠가모 공덕 라로브홀">
   <meta property="og:title" content="Hyo &amp; Noo · Wedding Day">
   <meta property="og:description" content="2027년 1월 16일 토요일">
   <meta property="og:type" content="website">
+  <!-- 카톡 미리보기 사진: assets/og-invitation.jpg (1200×630, 원본은 og/og-image.html). 카톡은 전체 주소만 읽어요.
+       커밍순 저장소에 남아 있는 assets/og-image.jpg(coming soon 그림)와 겹치지 않게 이름을 따로 뒀어요. -->
+  <meta property="og:image" content="https://hyo-noo.com/assets/og-invitation.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="theme-color" content="#1E1E1E">
-  <script>document.documentElement.classList.add("js");</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Pinyon+Script&family=Waiting+for+the+Sunrise&display=swap">
-  <link rel="preload" as="image" href="assets/illustration-ink.png">
-  <link rel="stylesheet" href="tokens.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
+  <!-- ?v= — bump this number on every upload so returning guests never mix an old file with a new one -->
+  <link rel="stylesheet" href="tokens.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-  <main class="stage" data-state="s1">
-    <h1 class="visually-hidden">Hyo &amp; Noo 결혼식 — 2027년 1월 16일 토요일</h1>
+  <main class="page">
 
-    <div class="scene" role="img" aria-label="닫힌 편지봉투가 열리고, 춤추는 두 사람이 그려진 Hyo &amp; Noo 카드가 나온 뒤, 2027년 1월 16일 칸에 save the date라고 적힌 달력이 그 위를 덮으며 확대돼요.">
+    <!-- ═══ Opening: the archive folder ═══ -->
+    <section class="opening" aria-labelledby="title">
+      <div class="stage">
+        <p class="cover-meta label" aria-hidden="true">
+          <span>2027.01.16 Sat</span>
+          <span>11:00 AM</span>
+        </p>
 
-      <div class="envelope" aria-hidden="true">
-        <div class="envelope__shadow"></div>
+        <div class="sheet sheet--kraft sheet--tab-left" aria-hidden="true">
+          <div class="sheet__tab"><span class="label" lang="en">The Route</span></div>
+          <div class="sheet__body"></div>
+        </div>
 
-        <svg class="envelope__back" viewBox="0 0 1100 800" preserveAspectRatio="none">
-          <rect class="kraft" width="1100" height="800" rx="6"/>
-          <rect class="inside" width="1100" height="800" rx="6"/>
-        </svg>
+        <figure class="print print--hero">
+          <img src="assets/photos/hero-park.jpg" alt="공원 잔디 위에서 웃고 있는 신랑 민우와 신부 효경" width="1066" height="1600" fetchpriority="high">
+          <p class="tape label" aria-hidden="true">No. 2027-0116</p>
+        </figure>
 
-        <svg class="envelope__pocket" viewBox="0 0 1100 800" preserveAspectRatio="none">
-          <path class="kraft" d="M0 6 Q0 0 8 2 L388 360 Q398 370 412 370 L688 370 Q702 370 712 360 L1092 2 Q1100 0 1100 6 L1100 794 Q1100 800 1094 800 L6 800 Q0 800 0 794 Z"/>
-          <path class="catchlight" d="M0 6 Q0 0 8 2 L388 360 Q396 368 406 370 L30 780 Q14 798 0 790 Z"/>
-          <path class="catchlight" d="M1100 6 Q1100 0 1092 2 L712 360 Q704 368 694 370 L1070 780 Q1086 798 1100 790 Z"/>
-          <path class="crease" d="M406 370 L30 780 M694 370 L1070 780"/>
-        </svg>
+        <div class="sheet sheet--dusk sheet--tab-mid" aria-hidden="true">
+          <div class="sheet__tab"><span class="label" lang="en">Invitation</span></div>
+          <div class="sheet__body"></div>
+        </div>
 
-        <div class="flap">
-          <svg class="flap__face flap__face--outer" viewBox="0 0 1100 704" preserveAspectRatio="none">
-            <path class="flap-shadow" d="M0 0 L1100 0 L604 668 Q550 724 496 668 Z" transform="translate(0 10)"/>
-            <path class="kraft" d="M0 0 L1100 0 L604 668 Q550 724 496 668 Z"/>
-            <path class="catchlight" d="M0 0 L1100 0 L604 668 Q550 724 496 668 Z"/>
+        <figure class="print snap" aria-hidden="true">
+          <svg class="clip" viewBox="0 0 20 58">
+            <path class="clip__shade" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
+            <path class="clip__body" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
+            <path class="clip__shine" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
           </svg>
-          <svg class="flap__face flap__face--inner" viewBox="0 0 1100 704" preserveAspectRatio="none">
-            <path class="kraft" d="M0 0 L1100 0 L604 668 Q550 724 496 668 Z"/>
-            <path class="inside" d="M0 0 L1100 0 L604 668 Q550 724 496 668 Z"/>
+          <img src="assets/photos/studio.jpg" alt="" width="426" height="640">
+        </figure>
+
+        <div class="sheet sheet--sky sheet--tab-right" aria-hidden="true">
+          <div class="sheet__tab"><span class="label" lang="en">Gallery</span></div>
+          <div class="sheet__body"></div>
+        </div>
+
+        <div class="sheet sheet--front sheet--tab-left">
+          <div class="sheet__tab" aria-hidden="true"><span class="label" lang="en">Guestbook</span></div>
+          <div class="sheet__body">
+            <div class="lockup">
+              <div class="lockup__rule">
+                <p class="lockup__kicker label" lang="en">The itinerary of</p>
+                <h1 class="lockup__names" id="title" lang="en">Hyo &amp; Noo</h1>
+              </div>
+              <p class="lockup__line">효경과 민우, 결혼합니다.</p>
+              <p class="lockup__route label" lang="en"><span>India</span><i></i><span>Seoul</span></p>
+            </div>
+          </div>
+        </div>
+
+        <p class="cue" aria-hidden="true">아래로 천천히 내려 보세요.</p>
+
+        <p class="end-title" lang="en" aria-hidden="true">Hyo &amp; Noo</p>
+        <p class="end-info">
+          <span>2027년 1월 16일 토요일 오전 11시</span>
+          <span>아펠가모 공덕 라로브홀</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ The Route: five stops, one line ═══ -->
+    <section class="folder folder--paper folder--tab-left" id="route" aria-labelledby="route-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">The Route</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="route-title">우리가 지나온 길</h2>
+          <p class="section-sub" lang="en">Our Timeline</p>
+        </header>
+
+        <div class="route" data-route data-story="photo">
+          <svg class="route__svg" aria-hidden="true">
+            <defs><clipPath id="route-clip"><rect class="route__clip" x="0" y="0" width="100%" height="0"/></clipPath></defs>
+            <path class="route__ghost"/>
+            <path class="route__line" clip-path="url(#route-clip)"/>
           </svg>
+
+          <article class="stop stop--left">
+            <span class="stop__pin" aria-hidden="true"></span>
+            <figure class="stop__media stamp" data-story-variant="drawn" aria-hidden="true">
+              <svg class="stamp__mark" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="44"/><circle cx="60" cy="60" r="35"/>
+                <path d="M4 50c12-6 20 6 32 0s20-6 32 0 20 6 32 0 12-6 16-3M4 62c12-6 20 6 32 0s20-6 32 0 20 6 32 0 12-6 16-3M4 74c12-6 20 6 32 0s20-6 32 0 20 6 32 0 12-6 16-3"/>
+              </svg>
+              <span class="stamp__place">India</span>
+              <span class="stamp__note label">First met</span>
+            </figure>
+            <figure class="stop__media print print--story" data-story-variant="photo">
+              <img src="assets/photos/story-india.jpg" alt="파란 하늘 아래 펄럭이는 인도 국기" width="800" height="1200" loading="lazy" decoding="async">
+              <p class="tape label" aria-hidden="true">First met</p>
+              <p class="print__caption label" lang="en" aria-hidden="true">India</p>
+            </figure>
+            <div class="stop__text">
+              <p class="stop__tag label" lang="en">01 India</p>
+              <p class="stop__line">낯선 나라 인도,<br>같은 길 위에서<br>처음 마주쳤습니다.</p>
+            </div>
+          </article>
+
+          <article class="stop stop--right">
+            <span class="stop__pin" aria-hidden="true"></span>
+            <figure class="stop__media print night" data-story-variant="drawn" aria-hidden="true">
+              <svg class="night__sky" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" data-stars></svg>
+              <span class="night__place label">Sri Lanka</span>
+            </figure>
+            <figure class="stop__media print print--story" data-story-variant="photo">
+              <img src="assets/photos/story-srilanka.jpg" alt="은하수가 흐르는 스리랑카의 밤하늘" width="1200" height="724" loading="lazy" decoding="async">
+              <p class="print__caption label" lang="en" aria-hidden="true">Sri Lanka</p>
+            </figure>
+            <div class="stop__text">
+              <p class="stop__tag label" lang="en">02 Sri Lanka</p>
+              <p class="stop__line">스리랑카,<br>쏟아지는 별 아래에서<br>우리의 이야기가<br>시작되었습니다.</p>
+            </div>
+          </article>
+
+          <article class="stop stop--left">
+            <span class="stop__pin" aria-hidden="true"></span>
+            <figure class="stop__media print print--video">
+              <svg class="clip" viewBox="0 0 20 58" aria-hidden="true">
+                <path class="clip__shade" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
+                <path class="clip__body" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
+                <path class="clip__shine" d="M6 54V11a4 4 0 0 1 8 0v36a6 6 0 0 1-12 0V8a8 8 0 0 1 16 0v38"/>
+              </svg>
+              <button class="loop-toggle" type="button" aria-label="영상 멈추기" data-loop-toggle>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path class="loop-toggle__pause" d="M6.5 4.5v11M13.5 4.5v11"/><path class="loop-toggle__play" d="M6.5 4.2v11.6L16 10z"/></svg>
+              </button>
+              <video class="loop" src="assets/video/mini-loop.mp4" poster="assets/video/mini-loop.jpg" muted loop playsinline preload="none" width="640" height="480" aria-label="밤의 다리 위, 미니 쿠퍼 오픈카에서 두 손을 드는 두 사람"></video>
+            </figure>
+            <div class="stop__text">
+              <p class="stop__tag label" lang="en">03 On the road</p>
+              <p class="stop__line">나란히 앉아 달리던<br>차의 창으로 늘<br>같은 바람이 불어왔습니다.</p>
+            </div>
+          </article>
+
+          <article class="stop stop--right">
+            <span class="stop__pin" aria-hidden="true"></span>
+            <figure class="stop__media stamp stamp--snow" data-story-variant="drawn" aria-hidden="true">
+              <svg class="stamp__mark" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="44"/><circle cx="60" cy="60" r="35"/>
+                <path d="M60 34v52M37.5 47l45 26M37.5 73l45-26M54 38l6 6 6-6M54 82l6-6 6 6"/>
+              </svg>
+              <span class="stamp__place">New York</span>
+              <span class="stamp__note label">Central Park</span>
+            </figure>
+            <figure class="stop__media print print--story" data-story-variant="photo">
+              <img src="assets/photos/story-newyork.jpg" alt="눈 덮인 겨울 센트럴파크와 호수 너머의 쌍둥이 탑 건물" width="802" height="1200" loading="lazy" decoding="async">
+              <p class="print__caption label" lang="en" aria-hidden="true">Central Park</p>
+            </figure>
+            <div class="stop__text">
+              <p class="stop__tag label" lang="en">04 New York</p>
+              <p class="stop__line">뉴욕 센트럴파크,<br>하얀 눈밭 위에서<br>평생을 약속했습니다.</p>
+            </div>
+          </article>
+
+          <article class="stop stop--left stop--last">
+            <span class="stop__pin stop__pin--end" aria-hidden="true"></span>
+            <figure class="stop__media print">
+              <img src="assets/photos/walk.jpg" alt="해 질 녘 공원을 나란히 걸어가는 두 사람" width="933" height="1400" loading="lazy" decoding="async">
+              <p class="tape label" aria-hidden="true">2027.01.16</p>
+            </figure>
+            <div class="stop__text">
+              <p class="stop__tag label" lang="en">05 Seoul</p>
+              <p class="stop__line">그리고 이제,<br>부부로서 첫걸음을<br>내딛습니다.</p>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <svg class="card" viewBox="0 0 800 1100" aria-hidden="true">
-        <defs>
-          <pattern id="grain-card" width="128" height="128" patternUnits="userSpaceOnUse">
-            <image href="assets/grain.png" width="128" height="128"/>
-          </pattern>
-          <path id="card-edge" d="M400.0 5.0 L405.0 5.5 L410.0 6.8 L415.0 8.9 L420.0 11.6 L425.0 14.6 L430.0 17.8 L435.0 20.8 L440.0 23.4 L445.0 25.4 L450.0 26.6 L455.0 27.0 L460.1 26.4 L465.1 25.0 L470.1 22.8 L475.1 20.1 L480.1 17.0 L485.1 13.8 L490.1 10.9 L495.1 8.3 L500.1 6.4 L505.1 5.3 L510.1 5.0 L515.1 5.7 L520.1 7.2 L525.1 9.5 L530.1 12.3 L535.1 15.4 L540.1 18.5 L545.1 21.5 L550.1 24.0 L555.1 25.8 L560.1 26.8 L565.1 26.9 L570.1 26.2 L575.1 24.5 L580.2 22.2 L585.2 19.4 L590.2 16.2 L595.2 13.1 L600.2 10.2 L605.2 7.8 L610.2 6.0 L615.2 5.1 L620.2 5.1 L625.2 6.0 L630.2 7.7 L635.2 10.1 L640.2 13.0 L645.2 16.1 L650.2 19.3 L655.2 22.1 L660.2 24.5 L665.2 26.1 L670.2 26.9 L675.2 26.8 L680.2 25.8 L685.2 24.0 L690.2 21.6 L695.2 18.6 L700.3 15.5 L705.3 12.4 L710.3 9.6 L715.3 7.3 L720.3 5.7 L725.3 5.0 L730.3 5.2 L735.3 6.3 L740.7 8.3 L746.1 11.4 L750.7 15.5 L754.6 20.1 L757.6 24.8 L760.0 29.5 L761.9 33.7 L763.8 37.5 L765.9 40.8 L768.3 43.8 L771.2 46.7 L774.5 49.7 L778.2 53.2 L781.9 57.3 L785.3 62.1 L788.4 67.1 L791.1 72.1 L793.2 77.1 L794.5 82.1 L795.0 87.1 L794.6 92.1 L793.3 97.1 L791.2 102.1 L788.5 107.1 L785.5 112.1 L782.3 117.1 L779.3 122.1 L776.7 127.1 L774.6 132.1 L773.4 137.2 L773.0 142.2 L773.5 147.2 L774.9 152.2 L777.1 157.2 L779.8 162.2 L782.9 167.2 L786.1 172.2 L789.0 177.2 L791.6 182.2 L793.6 187.2 L794.7 192.2 L795.0 197.2 L794.3 202.2 L792.8 207.2 L790.6 212.2 L787.8 217.2 L784.7 222.2 L781.6 227.2 L778.6 232.2 L776.1 237.2 L774.2 242.2 L773.2 247.2 L773.1 252.2 L773.8 257.3 L775.4 262.3 L777.7 267.3 L780.5 272.3 L783.7 277.3 L786.8 282.3 L789.7 287.3 L792.2 292.3 L793.9 297.3 L794.9 302.3 L794.9 307.3 L794.0 312.3 L792.4 317.3 L790.0 322.3 L787.1 327.3 L784.0 332.3 L780.8 337.3 L778.0 342.3 L775.6 347.3 L773.9 352.3 L773.1 357.3 L773.2 362.3 L774.1 367.3 L775.9 372.4 L778.4 377.4 L781.3 382.4 L784.4 387.4 L787.5 392.4 L790.4 397.4 L792.7 402.4 L794.2 407.4 L795.0 412.4 L794.8 417.4 L793.7 422.4 L791.8 427.4 L789.3 432.4 L786.3 437.4 L783.2 442.4 L780.1 447.4 L777.3 452.4 L775.1 457.4 L773.6 462.4 L773.0 467.4 L773.3 472.4 L774.5 477.4 L776.4 482.4 L779.0 487.4 L782.0 492.5 L785.2 497.5 L788.3 502.5 L791.0 507.5 L793.1 512.5 L794.5 517.5 L795.0 522.5 L794.6 527.5 L793.3 532.5 L791.3 537.5 L788.6 542.5 L785.6 547.5 L782.4 552.5 L779.4 557.5 L776.7 562.5 L774.7 567.5 L773.4 572.5 L773.0 577.5 L773.5 582.5 L774.9 587.5 L777.0 592.5 L779.7 597.5 L782.8 602.5 L786.0 607.5 L789.0 612.6 L791.6 617.6 L793.5 622.6 L794.7 627.6 L795.0 632.6 L794.4 637.6 L792.9 642.6 L790.7 647.6 L787.9 652.6 L784.8 657.6 L781.7 662.6 L778.7 667.6 L776.2 672.6 L774.3 677.6 L773.2 682.6 L773.0 687.6 L773.8 692.6 L775.3 697.6 L777.6 702.6 L780.5 707.6 L783.6 712.6 L786.7 717.6 L789.6 722.6 L792.1 727.6 L793.9 732.7 L794.8 737.7 L794.9 742.7 L794.1 747.7 L792.4 752.7 L790.0 757.7 L787.2 762.7 L784.0 767.7 L780.9 772.7 L778.0 777.7 L775.6 782.7 L774.0 787.7 L773.1 792.7 L773.1 797.7 L774.1 802.7 L775.8 807.7 L778.3 812.7 L781.2 817.7 L784.3 822.7 L787.5 827.7 L790.3 832.7 L792.6 837.7 L794.2 842.7 L794.9 847.8 L794.8 852.8 L793.8 857.8 L791.9 862.8 L789.4 867.8 L786.4 872.8 L783.3 877.8 L780.2 882.8 L777.4 887.8 L775.2 892.8 L773.7 897.8 L773.0 902.8 L773.3 907.8 L774.4 912.8 L776.4 917.8 L779.0 922.8 L781.9 927.8 L785.1 932.8 L788.2 937.8 L790.9 942.8 L793.1 947.8 L794.5 952.8 L795.0 957.8 L794.6 962.8 L793.4 967.9 L791.3 972.9 L788.7 977.9 L785.7 982.9 L782.5 987.9 L779.5 992.9 L776.8 997.9 L774.7 1002.9 L773.4 1007.9 L773.0 1012.9 L773.5 1017.9 L774.8 1022.9 L776.9 1027.9 L779.6 1032.9 L782.7 1037.9 L785.6 1043.1 L787.7 1048.9 L788.7 1055.0 L788.3 1061.3 L786.5 1067.2 L783.3 1072.5 L778.9 1076.8 L773.5 1079.9 L767.5 1081.7 L761.3 1082.2 L755.2 1081.6 L749.6 1080.2 L744.4 1078.3 L739.9 1076.2 L735.3 1074.3 L730.3 1073.2 L725.3 1073.0 L720.3 1073.7 L715.3 1075.3 L710.3 1077.6 L705.3 1080.4 L700.3 1083.5 L695.2 1086.6 L690.2 1089.6 L685.2 1092.0 L680.2 1093.8 L675.2 1094.8 L670.2 1094.9 L665.2 1094.1 L660.2 1092.5 L655.2 1090.1 L650.2 1087.3 L645.2 1084.1 L640.2 1081.0 L635.2 1078.1 L630.2 1075.7 L625.2 1074.0 L620.2 1073.1 L615.2 1073.1 L610.2 1074.0 L605.2 1075.8 L600.2 1078.2 L595.2 1081.1 L590.2 1084.2 L585.2 1087.4 L580.2 1090.2 L575.1 1092.5 L570.1 1094.2 L565.1 1094.9 L560.1 1094.8 L555.1 1093.8 L550.1 1092.0 L545.1 1089.5 L540.1 1086.5 L535.1 1083.4 L530.1 1080.3 L525.1 1077.5 L520.1 1075.2 L515.1 1073.7 L510.1 1073.0 L505.1 1073.3 L500.1 1074.4 L495.1 1076.3 L490.1 1078.9 L485.1 1081.8 L480.1 1085.0 L475.1 1088.1 L470.1 1090.8 L465.1 1093.0 L460.1 1094.4 L455.0 1095.0 L450.0 1094.6 L445.0 1093.4 L440.0 1091.4 L435.0 1088.8 L430.0 1085.8 L425.0 1082.6 L420.0 1079.6 L415.0 1076.9 L410.0 1074.8 L405.0 1073.5 L400.0 1073.0 L395.0 1073.5 L390.0 1074.8 L385.0 1076.9 L380.0 1079.6 L375.0 1082.6 L370.0 1085.8 L365.0 1088.8 L360.0 1091.4 L355.0 1093.4 L350.0 1094.6 L345.0 1095.0 L339.9 1094.4 L334.9 1093.0 L329.9 1090.8 L324.9 1088.1 L319.9 1085.0 L314.9 1081.8 L309.9 1078.9 L304.9 1076.3 L299.9 1074.4 L294.9 1073.3 L289.9 1073.0 L284.9 1073.7 L279.9 1075.2 L274.9 1077.5 L269.9 1080.3 L264.9 1083.4 L259.9 1086.5 L254.9 1089.5 L249.9 1092.0 L244.9 1093.8 L239.9 1094.8 L234.9 1094.9 L229.9 1094.2 L224.9 1092.5 L219.8 1090.2 L214.8 1087.4 L209.8 1084.2 L204.8 1081.1 L199.8 1078.2 L194.8 1075.8 L189.8 1074.0 L184.8 1073.1 L179.8 1073.1 L174.8 1074.0 L169.8 1075.7 L164.8 1078.1 L159.8 1081.0 L154.8 1084.1 L149.8 1087.3 L144.8 1090.1 L139.8 1092.5 L134.8 1094.1 L129.8 1094.9 L124.8 1094.8 L119.8 1093.8 L114.8 1092.0 L109.8 1089.6 L104.8 1086.6 L99.7 1083.5 L94.7 1080.4 L89.7 1077.6 L84.7 1075.3 L79.7 1073.7 L74.7 1073.0 L69.7 1073.2 L64.7 1074.3 L60.1 1076.2 L55.6 1078.3 L50.4 1080.2 L44.8 1081.6 L38.7 1082.2 L32.5 1081.7 L26.5 1079.9 L21.1 1076.8 L16.7 1072.5 L13.5 1067.2 L11.7 1061.3 L11.3 1055.0 L12.3 1048.9 L14.4 1043.1 L17.3 1037.9 L20.4 1032.9 L23.1 1027.9 L25.2 1022.9 L26.5 1017.9 L27.0 1012.9 L26.6 1007.9 L25.3 1002.9 L23.2 997.9 L20.5 992.9 L17.5 987.9 L14.3 982.9 L11.3 977.9 L8.7 972.9 L6.6 967.9 L5.4 962.8 L5.0 957.8 L5.5 952.8 L6.9 947.8 L9.1 942.8 L11.8 937.8 L14.9 932.8 L18.1 927.8 L21.0 922.8 L23.6 917.8 L25.6 912.8 L26.7 907.8 L27.0 902.8 L26.3 897.8 L24.8 892.8 L22.6 887.8 L19.8 882.8 L16.7 877.8 L13.6 872.8 L10.6 867.8 L8.1 862.8 L6.2 857.8 L5.2 852.8 L5.1 847.8 L5.8 842.7 L7.4 837.7 L9.7 832.7 L12.5 827.7 L15.7 822.7 L18.8 817.7 L21.7 812.7 L24.2 807.7 L25.9 802.7 L26.9 797.7 L26.9 792.7 L26.0 787.7 L24.4 782.7 L22.0 777.7 L19.1 772.7 L16.0 767.7 L12.8 762.7 L10.0 757.7 L7.6 752.7 L5.9 747.7 L5.1 742.7 L5.2 737.7 L6.1 732.7 L7.9 727.6 L10.4 722.6 L13.3 717.6 L16.4 712.6 L19.5 707.6 L22.4 702.6 L24.7 697.6 L26.2 692.6 L27.0 687.6 L26.8 682.6 L25.7 677.6 L23.8 672.6 L21.3 667.6 L18.3 662.6 L15.2 657.6 L12.1 652.6 L9.3 647.6 L7.1 642.6 L5.6 637.6 L5.0 632.6 L5.3 627.6 L6.5 622.6 L8.4 617.6 L11.0 612.6 L14.0 607.5 L17.2 602.5 L20.3 597.5 L23.0 592.5 L25.1 587.5 L26.5 582.5 L27.0 577.5 L26.6 572.5 L25.3 567.5 L23.3 562.5 L20.6 557.5 L17.6 552.5 L14.4 547.5 L11.4 542.5 L8.7 537.5 L6.7 532.5 L5.4 527.5 L5.0 522.5 L5.5 517.5 L6.9 512.5 L9.0 507.5 L11.7 502.5 L14.8 497.5 L18.0 492.5 L21.0 487.4 L23.6 482.4 L25.5 477.4 L26.7 472.4 L27.0 467.4 L26.4 462.4 L24.9 457.4 L22.7 452.4 L19.9 447.4 L16.8 442.4 L13.7 437.4 L10.7 432.4 L8.2 427.4 L6.3 422.4 L5.2 417.4 L5.0 412.4 L5.8 407.4 L7.3 402.4 L9.6 397.4 L12.5 392.4 L15.6 387.4 L18.7 382.4 L21.6 377.4 L24.1 372.4 L25.9 367.3 L26.8 362.3 L26.9 357.3 L26.1 352.3 L24.4 347.3 L22.0 342.3 L19.2 337.3 L16.0 332.3 L12.9 327.3 L10.0 322.3 L7.6 317.3 L6.0 312.3 L5.1 307.3 L5.1 302.3 L6.1 297.3 L7.8 292.3 L10.3 287.3 L13.2 282.3 L16.3 277.3 L19.5 272.3 L22.3 267.3 L24.6 262.3 L26.2 257.3 L26.9 252.2 L26.8 247.2 L25.8 242.2 L23.9 237.2 L21.4 232.2 L18.4 227.2 L15.3 222.2 L12.2 217.2 L9.4 212.2 L7.2 207.2 L5.7 202.2 L5.0 197.2 L5.3 192.2 L6.4 187.2 L8.4 182.2 L11.0 177.2 L13.9 172.2 L17.1 167.2 L20.2 162.2 L22.9 157.2 L25.1 152.2 L26.5 147.2 L27.0 142.2 L26.6 137.2 L25.4 132.1 L23.3 127.1 L20.7 122.1 L17.7 117.1 L14.5 112.1 L11.5 107.1 L8.8 102.1 L6.7 97.1 L5.4 92.1 L5.0 87.1 L5.5 82.1 L6.8 77.1 L8.9 72.1 L11.6 67.1 L14.7 62.1 L18.1 57.3 L21.8 53.2 L25.5 49.7 L28.8 46.7 L31.7 43.8 L34.1 40.8 L36.2 37.5 L38.1 33.7 L40.0 29.5 L42.4 24.8 L45.4 20.1 L49.3 15.5 L53.9 11.4 L59.3 8.3 L64.7 6.3 L69.7 5.2 L74.7 5.0 L79.7 5.7 L84.7 7.3 L89.7 9.6 L94.7 12.4 L99.7 15.5 L104.8 18.6 L109.8 21.6 L114.8 24.0 L119.8 25.8 L124.8 26.8 L129.8 26.9 L134.8 26.1 L139.8 24.5 L144.8 22.1 L149.8 19.3 L154.8 16.1 L159.8 13.0 L164.8 10.1 L169.8 7.7 L174.8 6.0 L179.8 5.1 L184.8 5.1 L189.8 6.0 L194.8 7.8 L199.8 10.2 L204.8 13.1 L209.8 16.2 L214.8 19.4 L219.8 22.2 L224.9 24.5 L229.9 26.2 L234.9 26.9 L239.9 26.8 L244.9 25.8 L249.9 24.0 L254.9 21.5 L259.9 18.5 L264.9 15.4 L269.9 12.3 L274.9 9.5 L279.9 7.2 L284.9 5.7 L289.9 5.0 L294.9 5.3 L299.9 6.4 L304.9 8.3 L309.9 10.9 L314.9 13.8 L319.9 17.0 L324.9 20.1 L329.9 22.8 L334.9 25.0 L339.9 26.4 L345.0 27.0 L350.0 26.6 L355.0 25.4 L360.0 23.4 L365.0 20.8 L370.0 17.8 L375.0 14.6 L380.0 11.6 L385.0 8.9 L390.0 6.8 L395.0 5.5 Z"/>
-        </defs>
-        <use href="#card-edge" class="paper"/>
-        <use href="#card-edge" fill="url(#grain-card)"/>
-        <text class="card__names" x="400" y="292" lang="en">Hyo&amp;Noo</text>
-        <image href="assets/illustration-ink.png" x="60" y="368" width="680" height="440.6"/>
-        <text class="card__day" x="400" y="936" lang="en">Wedding Day</text>
-      </svg>
+    <!-- ═══ Invitation: the ticket ═══ -->
+    <section class="folder folder--sky folder--tab-right" id="invitation" aria-labelledby="invitation-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Invitation</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="invitation-title">초대합니다.</h2>
+          <p class="section-lede">그 길의 끝에서 저희 두 사람,<br>소중한 분들을 모시려 합니다.</p>
+        </header>
 
-      <svg class="calendar" viewBox="0 0 780 1072.5" aria-hidden="true">
-        <defs>
-          <pattern id="grain-cal" width="62" height="62" patternUnits="userSpaceOnUse">
-            <image href="assets/grain.png" width="62" height="62"/>
-          </pattern>
-        </defs>
-        <rect class="paper" width="780" height="1072.5"/>
-        <rect fill="url(#grain-cal)" width="780" height="1072.5"/>
-        <text class="cal__month" x="40" y="236" lang="en">January</text>
-        <text class="cal__year" x="740" y="236">2027</text>
-        <g class="cal__weekdays" lang="en">
-          <text x="132" y="338">M</text>
-          <text x="232" y="338">T</text>
-          <text x="332" y="338">W</text>
-          <text x="432" y="338">T</text>
-          <text x="532" y="338">F</text>
-          <text x="632" y="338">S</text>
-          <text x="732" y="338">S</text>
-        </g>
-        <rect class="cal__mark" x="540" y="588" width="100" height="118"/>
-        <path class="cal__grid" d="M40 352V942M140 352V942M240 352V942M340 352V942M440 352V942M540 352V942M640 352V942M740 352V942M40 352H740M40 470H740M40 588H740M40 706H740M40 824H740M40 942H740"/>
-        <g class="cal__dates">
-          <text x="532" y="372">1</text>
-          <text x="632" y="372">2</text>
-          <text x="732" y="372">3</text>
-          <text x="132" y="490">4</text>
-          <text x="232" y="490">5</text>
-          <text x="332" y="490">6</text>
-          <text x="432" y="490">7</text>
-          <text x="532" y="490">8</text>
-          <text x="632" y="490">9</text>
-          <text x="732" y="490">10</text>
-          <text x="132" y="608">11</text>
-          <text x="232" y="608">12</text>
-          <text x="332" y="608">13</text>
-          <text x="432" y="608">14</text>
-          <text x="532" y="608">15</text>
-          <text x="632" y="608">16</text>
-          <text x="732" y="608">17</text>
-          <text x="132" y="726">18</text>
-          <text x="232" y="726">19</text>
-          <text x="332" y="726">20</text>
-          <text x="432" y="726">21</text>
-          <text x="532" y="726">22</text>
-          <text x="632" y="726">23</text>
-          <text x="732" y="726">24</text>
-          <text x="132" y="844">25</text>
-          <text x="232" y="844">26</text>
-          <text x="332" y="844">27</text>
-          <text x="432" y="844">28</text>
-          <text x="532" y="844">29</text>
-          <text x="632" y="844">30</text>
-          <text x="732" y="844">31</text>
-        </g>
-        <g class="cal__note" transform="rotate(-7 590 647)" lang="en">
-          <text class="cal__hand" x="587" y="641">save the</text>
-          <text class="cal__hand" x="594" y="670">date</text>
-          <path class="doodle doodle--light" d="M557.0 601.5Q558.4 608.6 565.5 610.0Q558.4 611.4 557.0 618.5Q555.6 611.4 548.5 610.0Q555.6 608.6 557.0 601.5Z"/>
-          <path class="doodle doodle--light" d="M570.0 595.5Q570.7 599.3 574.5 600.0Q570.7 600.7 570.0 604.5Q569.3 600.7 565.5 600.0Q569.3 599.3 570.0 595.5Z"/>
-          <path class="doodle doodle--light" d="M549.1 686.2L560.9 687.8M552.6 681.5L557.4 692.5M558.7 682.3L551.3 691.7"/>
-          <path class="doodle doodle--light" d="M576.5 694.4L584.5 695.6M578.9 691.1L582.1 698.9M583.1 691.6L577.9 698.4"/>
-          <path class="doodle doodle--ink scribble scribble--underline" pathLength="1" d="M566 679C578 676 593 674 604 674C608 674 611 673 614 671"/>
-          <path class="doodle doodle--ink scribble scribble--star" pathLength="1" d="M620.2 673.3L625.9 656.8L631.1 673.6L616.9 663.2L633.9 662.7L620.6 674"/>
-        </g>
-      </svg>
-    </div>
+        <div class="ticket-wrap" data-reveal>
+        <article class="ticket">
+          <div class="ticket__main">
+            <p class="ticket__route label" lang="en"><span>India</span><i aria-hidden="true"></i><span>Seoul</span></p>
+            <dl class="ticket__fields">
+              <div class="ticket__field">
+                <dt class="key">신랑</dt>
+                <dd><strong>김민우</strong><span>김주석 · 유영순의 아들</span></dd>
+              </div>
+              <div class="ticket__field">
+                <dt class="key">신부</dt>
+                <dd><strong>김효경</strong><span>김홍익 · 김정숙의 딸</span></dd>
+              </div>
+              <div class="ticket__field ticket__field--wide">
+                <dt class="key">일시</dt>
+                <dd><strong>2027년 1월 16일 토요일</strong><span>오전 11시</span></dd>
+              </div>
+              <div class="ticket__field ticket__field--wide">
+                <dt class="key">장소</dt>
+                <dd><strong>아펠가모 공덕 라로브홀</strong><span>효성해링턴스퀘어 B동 7층</span></dd>
+              </div>
+            </dl>
+          </div>
+          <div class="ticket__stub" aria-hidden="true">
+            <p class="ticket__names" lang="en">Hyo &amp; Noo</p>
+            <p class="label">No. 2027-0116</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
 
-    <p class="caption" lang="en">coming soon…</p>
+    <!-- ═══ The Day: calendar + countdown ═══ -->
+    <section class="folder folder--kraft folder--tab-mid" id="day" aria-labelledby="day-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">The Day</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="day-title">2027년 1월 16일 토요일<br>오전 11시</h2>
+        </header>
 
-    <button class="pause" type="button" aria-pressed="false" aria-label="애니메이션 일시정지" hidden>
-      <span class="pause__label" lang="en" aria-hidden="true">tap to play</span>
-    </button>
+        <figure class="calendar" data-calendar aria-label="2027년 1월 달력, 16일 토요일 표시">
+          <figcaption class="calendar__head">
+            <span class="calendar__month">1월</span>
+            <span class="label" lang="en">January 2027</span>
+          </figcaption>
+          <div class="calendar__grid" aria-hidden="true"></div>
+        </figure>
+
+        <p class="countdown" data-countdown aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ═══ Gallery: the film + the prints ═══ -->
+    <section class="folder folder--dark folder--tab-left" id="gallery" aria-labelledby="gallery-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Gallery</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="gallery-title">우리의 장면들</h2>
+          <p class="section-lede">사진을 누르면 크게 볼 수 있어요.</p>
+        </header>
+
+        <figure class="film" data-reveal>
+          <button class="loop-toggle" type="button" aria-label="영상 멈추기" data-loop-toggle>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path class="loop-toggle__pause" d="M6.5 4.5v11M13.5 4.5v11"/><path class="loop-toggle__play" d="M6.5 4.2v11.6L16 10z"/></svg>
+          </button>
+          <video class="loop" src="assets/video/film-loop.mp4" poster="assets/video/film-loop.jpg" muted loop playsinline preload="none" width="960" height="540" aria-label="노을 진 들판에서 웃으며 뛰어가는 두 사람"></video>
+          <figcaption class="label">From the prologue film</figcaption>
+        </figure>
+
+        <div class="gallery" data-gallery>
+          <div class="gallery__col"></div>
+          <div class="gallery__col"></div>
+        </div>
+        <button class="button button--ghost gallery__more" type="button" data-gallery-more>사진 더 보기</button>
+      </div>
+    </section>
+
+    <!-- ═══ Directions ═══ -->
+    <section class="folder folder--paper folder--tab-right" id="directions" aria-labelledby="directions-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Directions</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="directions-title">오시는 길</h2>
+        </header>
+
+        <div class="venue">
+          <p class="venue__name">아펠가모 공덕 라로브홀</p>
+          <p class="venue__address">서울특별시 마포구 마포대로 92<br>효성해링턴스퀘어 B동 7층</p>
+          <button class="button button--small" type="button" data-copy="서울특별시 마포구 마포대로 92 효성해링턴스퀘어 B동 7층">주소 복사</button>
+        </div>
+
+        <figure class="map" data-reveal>
+          <svg class="map__svg" viewBox="0 0 320 170" role="img" aria-labelledby="map-desc">
+            <desc id="map-desc">약도: 마포대로와 공덕오거리 사이, 공덕역 10번 출구 바로 옆에 아펠가모 공덕 라로브홀이 있고, 길 건너편에 글래드호텔, 오른쪽에 이마트가 있습니다.</desc>
+            <path class="map__road map__road--main" d="M9 37.4H311M251.7 9V161M251.7 37.4 277 65"/>
+            <path class="map__road" d="M102.8 40.3 134.4 96.8 147.9 127.5V159M35.2 88.6 134.4 96.8 249 76.7"/>
+            <path class="map__walk" d="M166 121.2h8"/>
+            <rect class="map__block" x="183" y="51" width="11" height="11"/>
+            <circle class="map__dot" cx="218.3" cy="128.4" r="2.6"/>
+            <circle class="map__exit" cx="159.3" cy="121.2" r="7"/>
+            <text class="map__exit-no" x="159.3" y="124.4">10</text>
+            <rect class="map__venue" x="174.5" y="114.7" width="13" height="13"/>
+            <text class="map__label map__label--road" x="12" y="27">마포대로</text>
+            <text class="map__label map__label--road" x="257" y="23">공덕오거리</text>
+            <text class="map__label" x="188.5" y="76">글래드호텔</text>
+            <text class="map__label" x="150" y="106">공덕역 10번 출구</text>
+            <text class="map__label map__label--start" x="223.5" y="131.4">이마트</text>
+            <text class="map__label map__label--venue" x="190" y="148">아펠가모 공덕 라로브홀</text>
+          </svg>
+        </figure>
+
+        <div class="map-links">
+          <a class="button" href="https://map.naver.com/p/search/%EC%95%84%ED%8E%A0%EA%B0%80%EB%AA%A8%20%EA%B3%B5%EB%8D%95" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="button" href="https://map.kakao.com/link/search/%EC%95%84%ED%8E%A0%EA%B0%80%EB%AA%A8%20%EA%B3%B5%EB%8D%95" target="_blank" rel="noopener">카카오맵</a>
+        </div>
+
+        <dl class="ways">
+          <div class="ways__item">
+            <dt class="key">지하철</dt>
+            <dd>
+              <p>공덕역 <strong>10번 출구</strong> (경의중앙선 · 공항철도)<br>도보 30초</p>
+              <p>공덕역 <strong>7번 출구</strong> (5호선 · 6호선)<br>도보 2분</p>
+            </dd>
+          </div>
+          <div class="ways__item">
+            <dt class="key">버스</dt>
+            <dd>
+              <p>간선 160, 260, 600</p>
+              <p>지선 7013A, 7013B, 7611</p>
+              <p>마을 마포01, 마포02, 마포10</p>
+              <p>일반 1002 · 공항 6015, 6021</p>
+            </dd>
+          </div>
+          <div class="ways__item">
+            <dt class="key">주차</dt>
+            <dd>
+              <p>효성해링턴스퀘어 본 건물 주차,<br><strong>2시간 무료</strong></p>
+              <p class="ways__note">내비게이션에 <strong>‘공덕역 10번 출구’</strong>를 검색하시면 주차장 입구로 안내됩니다.</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ═══ Gift: accounts ═══ -->
+    <section class="folder folder--sky folder--tab-left" id="gift" aria-labelledby="gift-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Gift</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="gift-title">마음 전하실 곳</h2>
+          <p class="section-lede">참석이 어려우신 분들을 위해<br>계좌를 함께 적어 두었습니다.<br>너그러운 마음으로 양해 부탁드립니다.</p>
+        </header>
+
+        <details class="accounts card">
+          <summary class="accounts__summary">신랑 측 계좌</summary>
+          <ul class="accounts__list">
+            <li class="account" data-account="국민은행 57790104013219" data-pay="groom">
+              <p class="account__who"><span class="key">신랑</span> 김민우</p>
+              <p class="account__number">국민 <span class="account__digits">577901-04-013219</span></p>
+            </li>
+            <li class="account" data-account="국민은행 91480101506117" data-pay="groomFather">
+              <p class="account__who"><span class="key">아버지</span> 김주석</p>
+              <p class="account__number">국민 <span class="account__digits">914801-01-506117</span></p>
+            </li>
+            <li class="account" data-account="신한은행 110469273727" data-pay="groomMother">
+              <p class="account__who"><span class="key">어머니</span> 유영순</p>
+              <p class="account__number">신한 <span class="account__digits">110-469-273727</span></p>
+            </li>
+          </ul>
+        </details>
+
+        <details class="accounts card">
+          <summary class="accounts__summary">신부 측 계좌</summary>
+          <ul class="accounts__list">
+            <li class="account" data-account="신한은행 110484611069" data-pay="bride">
+              <p class="account__who"><span class="key">신부</span> 김효경</p>
+              <p class="account__number">신한 <span class="account__digits">110-484-611069</span></p>
+            </li>
+            <li class="account" data-account="신한은행 110102534261" data-pay="brideFather">
+              <p class="account__who"><span class="key">아버지</span> 김홍익</p>
+              <p class="account__number">신한 <span class="account__digits">110-102-534261</span></p>
+            </li>
+            <li class="account" data-account="iM뱅크 07507473902001" data-pay="brideMother">
+              <p class="account__who"><span class="key">어머니</span> 김정숙</p>
+              <p class="account__number">iM뱅크 <span class="account__digits">075-07-473902-001</span></p>
+            </li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ═══ RSVP ═══ -->
+    <section class="folder folder--paper folder--tab-right" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">RSVP</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="rsvp-title">참석 의사를 알려 주세요.</h2>
+          <p class="section-lede">한 분 한 분 정성껏 모실 수 있도록<br>미리 알려 주시면 감사하겠습니다.</p>
+        </header>
+
+        <form class="card card--kraft form" data-form="rsvp" novalidate>
+          <fieldset class="field">
+            <legend class="field__label">어느 쪽 하객이신가요?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="side" value="신랑측" required><span>신랑측</span></label>
+              <label class="choice"><input type="radio" name="side" value="신부측"><span>신부측</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label class="field__label" for="rsvp-name">성함</label>
+            <input class="input" id="rsvp-name" name="name" type="text" autocomplete="name" maxlength="20" required>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field__label">참석하시나요?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="attend" value="참석" required><span>참석할게요</span></label>
+              <label class="choice"><input type="radio" name="attend" value="불참"><span>어려워요</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form__more" data-when-attending hidden>
+            <div class="field">
+              <span class="field__label" id="rsvp-count-label">본인 포함 인원</span>
+              <div class="stepper" role="group" aria-labelledby="rsvp-count-label">
+                <button class="stepper__btn" type="button" data-step="-1" aria-label="한 명 줄이기">−</button>
+                <output class="stepper__value" name="countOut">1</output>
+                <input type="hidden" name="count" value="1">
+                <button class="stepper__btn" type="button" data-step="1" aria-label="한 명 늘리기">+</button>
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend class="field__label">식사하시나요?</legend>
+              <div class="choices choices--three">
+                <label class="choice"><input type="radio" name="meal" value="예정"><span>네</span></label>
+                <label class="choice"><input type="radio" name="meal" value="안 함"><span>아니요</span></label>
+                <label class="choice"><input type="radio" name="meal" value="미정"><span>미정</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form__status" role="status" data-status></p>
+          <button class="button button--primary" type="submit">참석 의사 보내기</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ═══ Guestbook ═══ -->
+    <section class="folder folder--kraft folder--tab-left" id="guestbook" aria-labelledby="guestbook-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Guestbook</span></div>
+      <div class="folder__body">
+        <header class="section-head">
+          <h2 class="section-title" id="guestbook-title">축하의 말을 남겨 주세요.</h2>
+          <p class="section-lede">남겨 주신 글은<br>두 사람이 오래 간직하겠습니다.</p>
+        </header>
+
+        <form class="card form" data-form="guestbook" novalidate>
+          <div class="field">
+            <label class="field__label" for="gb-name">이름</label>
+            <input class="input" id="gb-name" name="name" type="text" autocomplete="name" maxlength="20" required>
+          </div>
+          <div class="field">
+            <label class="field__label" for="gb-message">메시지</label>
+            <textarea class="input input--area" id="gb-message" name="message" maxlength="300" rows="4" required></textarea>
+          </div>
+          <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form__status" role="status" data-status></p>
+          <button class="button button--primary" type="submit">남기기</button>
+        </form>
+
+        <ol class="notes" data-notes aria-label="남겨 주신 축하 메시지"></ol>
+        <button class="button button--ghost notes__more" type="button" data-notes-more hidden>더 보기</button>
+      </div>
+    </section>
+
+    <!-- ═══ Thank you ═══ -->
+    <section class="folder folder--dark folder--tab-right closing" id="closing" aria-labelledby="closing-title">
+      <div class="folder__tab" aria-hidden="true"><span class="label" lang="en">Thank You</span></div>
+      <div class="folder__body">
+        <img class="closing__art" src="assets/illustration-khadi.png" alt="" width="900" height="583" loading="lazy" decoding="async">
+        <h2 class="closing__title" id="closing-title">저희의 새로운 시작을<br>곁에서 함께 지켜봐 주세요.</h2>
+        <p class="closing__names" lang="en" aria-hidden="true">Hyo &amp; Noo</p>
+        <button class="button button--on-dark" type="button" data-copy-url>청첩장 주소 복사</button>
+        <p class="closing__foot">2027년 1월 16일, 서울 공덕에서</p>
+        <p class="credit">©채채</p>
+      </div>
+    </section>
+
   </main>
 
-  <script src="main.js"></script>
+  <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="닫기">닫기</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption class="lightbox__count label" data-lightbox-count></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-step="-1" aria-label="이전 사진">이전</button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-step="1" aria-label="다음 사진">다음</button>
+  </div>
+
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+
+  <script src="config.js?v=3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="main.js?v=3"></script>
 </body>
 </html>
